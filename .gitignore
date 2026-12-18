@@ -2,3 +2,9 @@ _site/
 push.sh
 .DS_Store
 *.scssc
+
+# LaTeX build files of the CV (CV.pdf and files/CV.pdf are kept)
+CV.aux
+CV.log
+CV.out
+CV.synctex.gz
