@@ -59,8 +59,6 @@
             --ok-ink: #1c6638;
             --rr-bg: #fcf0d9;
             --rr-ink: #825000;
-            --sub-bg: #ebeff3;
-            --sub-ink: #46535e;
 
             --font: "Source Sans 3", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
             --content: 52rem;
@@ -84,8 +82,6 @@
                 --ok-ink: #8fd4a5;
                 --rr-bg: #392b11;
                 --rr-ink: #efc27c;
-                --sub-bg: #212b33;
-                --sub-ink: #b6c3cd;
             }
         }
 
@@ -401,15 +397,25 @@
             background: var(--rr-bg);
             color: var(--rr-ink);
         }
-        .badge.submitted {
-            background: var(--sub-bg);
-            color: var(--sub-ink);
-        }
         .paper-year {
             padding-top: 0.12rem;
             color: var(--muted);
             font-size: 0.95rem;
             font-variant-numeric: tabular-nums;
+        }
+
+        /* Referee service: one pill per journal, wrapping as the list grows */
+        .journals {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.55rem;
+            margin-top: 1.1rem;
+        }
+        .journals li {
+            padding: 0.4rem 0.95rem;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--card);
         }
 
         /* Footer */
@@ -486,6 +492,7 @@
         <div class="wrap">
             <nav class="topnav" aria-label="Sections">
                 <a href="#research">Research</a>
+                <a href="#service">Service</a>
                 <a href="files/CV.pdf" target="_blank" rel="noopener">CV</a>
             </nav>
         </div>
@@ -573,11 +580,17 @@
                     <div>
                         <h4 class="paper-title"><a href="https://arxiv.org/abs/2410.23852" target="_blank" rel="noopener">Bagging the Network<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h4>
                         <p class="paper-authors">with <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a> and <a href="https://zhentaoshi.github.io/" target="_blank" rel="noopener">Zhentao Shi</a></p>
-                        <p class="paper-status"><span class="badge submitted">Submitted</span></p>
                     </div>
                     <p class="paper-year">2025</p>
                 </li>
             </ol>
+        </section>
+
+        <section class="section" id="service" aria-labelledby="service-title">
+            <h2 class="section-title" id="service-title">Referee Service</h2>
+            <ul class="journals">
+                <li><em>Econometric Theory</em></li>
+            </ul>
         </section>
     </main>
 
