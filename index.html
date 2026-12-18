@@ -7,11 +7,11 @@
     <meta name="description" content="Ph.D. Candidate in Economics at The Chinese University of Hong Kong">
     <meta name="author" content="Yapeng Zheng">
     <meta name="google-site-verification" content="pacN-Sv_w9Ds7dnQWN4OAfzPTRNr604vEIsfW4SkeoE">
-    <meta name="last-updated" content="2026-12-13">
+    <meta name="last-updated" content="2026-12-18">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231b5a72'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='31' text-anchor='middle' fill='%23ffffff'%3EYZ%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Spectral+SC:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300..700;1,400..600&display=swap" rel="stylesheet">
     <style>
         :root {
             /* Layout: an academic CV on the web. The portrait and the section labels sit in a
@@ -25,8 +25,7 @@
             --accent: #1b5a72;
             --accent-line: #a6c1cc;
 
-            --font-text: "Spectral", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-            --font-caps: "Spectral SC", "Spectral", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            --font-text: "Source Sans 3", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 
             --margin-col: 11rem;
             --gutter: 3rem;
@@ -93,8 +92,8 @@
             align-items: start;
         }
         .caps {
-            font-family: var(--font-caps);
-            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
         }
 
         /* Masthead */
@@ -129,7 +128,7 @@
         .role {
             margin-top: 0.7rem;
             color: var(--ink-soft);
-            font-size: 1.05rem;
+            font-size: 0.92rem;
         }
         .bio {
             margin-top: 1.6rem;
@@ -137,21 +136,12 @@
             font-size: 1.08rem;
             text-wrap: pretty;
         }
-        .interests {
-            margin-top: 0.9rem;
-            max-width: 36em;
-            text-wrap: pretty;
-        }
-        .interests .caps {
-            color: var(--ink-soft);
-            margin-right: 0.5em;
-        }
         .links {
             display: flex;
             flex-wrap: wrap;
             gap: 0.4rem 1.75rem;
             margin-top: 1.6rem;
-            font-size: 1.02rem;
+            font-size: 0.92rem;
         }
 
         /* Sections */
@@ -168,11 +158,11 @@
         section h2 {
             position: sticky;
             top: 1.5rem;
-            font-family: var(--font-caps);
-            font-size: 1.05rem;
-            font-weight: 500;
+            font-size: 0.9rem;
+            font-weight: 600;
             line-height: 1.35;
-            letter-spacing: 0.06em;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
             color: var(--accent);
             text-wrap: balance;
         }
@@ -197,6 +187,13 @@
             line-height: 1.35;
             text-wrap: balance;
         }
+        .entry h3 a {
+            color: var(--accent);
+            text-decoration-color: transparent;
+        }
+        .entry h3 a:hover {
+            text-decoration-color: currentColor;
+        }
         .entry p {
             text-wrap: pretty;
         }
@@ -204,8 +201,7 @@
         .entry p + p {
             margin-top: 0.15rem;
         }
-        .authors,
-        .note {
+        .authors {
             color: var(--ink-soft);
         }
         .authors a {
@@ -259,9 +255,6 @@
             }
         }
         @media (max-width: 30rem) {
-            .interests .caps {
-                display: block;
-            }
             .entry {
                 grid-template-columns: minmax(0, 1fr);
             }
@@ -306,8 +299,6 @@
 
                 <p class="bio">I am a Ph.D. Candidate in Economics at The Chinese University of Hong Kong, advised by Professor <a href="https://zhentaoshi.github.io/" target="_blank" rel="noopener">Zhentao Shi</a>. I specialize in econometrics.</p>
 
-                <p class="interests"><span class="caps">Research interests</span> Network Formation, Peer Effects, Synthetic Control Methods, Panel Data Models</p>
-
                 <nav class="links caps" aria-label="CV and contact">
                     <a href="https://yapengzheng.github.io/files/CV.pdf" target="_blank" rel="noopener">CV</a>
                     <a href="mailto:yapengzheng@link.cuhk.edu.hk">Email</a>
@@ -322,7 +313,7 @@
                 <ul class="entries">
                     <li class="entry">
                         <div>
-                            <h3>Initial-Condition-Robust Inference in Autoregressive Models</h3>
+                            <h3><a href="https://arxiv.org/pdf/2602.09382" target="_blank" rel="noopener">Initial-Condition-Robust Inference in Autoregressive Models</a></h3>
                             <p class="authors">with Donald W. K. Andrews and <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a></p>
                             <p><span class="status">Accepted at <em>Journal of Business &amp; Economic Statistics</em></span> <a class="eprint" href="https://arxiv.org/pdf/2602.09382" target="_blank" rel="noopener">arXiv:2602.09382</a></p>
                         </div>
@@ -336,14 +327,15 @@
                 <ul class="entries">
                     <li class="entry">
                         <div>
-                            <h3>Laplace Approximation for Sparse Network Formation with Correlated Random Effects</h3>
+                            <h3><a href="https://ssrn.com/abstract=7835898" target="_blank" rel="noopener">Laplace Approximation for Sparse Network Formation with Correlated Random Effects</a></h3>
                             <p class="authors">with <a href="https://www.waynegao.com" target="_blank" rel="noopener">Wayne Yuan Gao</a> and <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a></p>
+                            <p><a class="eprint" href="https://ssrn.com/abstract=7835898" target="_blank" rel="noopener">SSRN 7835898</a></p>
                         </div>
                         <p class="when">2026</p>
                     </li>
                     <li class="entry">
                         <div>
-                            <h3>Robust Inference for Dynamic Panel Data Models</h3>
+                            <h3><a href="https://ssrn.com/abstract=7835378" target="_blank" rel="noopener">Robust Inference for Dynamic Panel Data Models</a></h3>
                             <p class="authors">with Donald W. K. Andrews and <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a></p>
                             <p><a class="eprint" href="https://ssrn.com/abstract=7835378" target="_blank" rel="noopener">SSRN 7835378</a></p>
                         </div>
@@ -351,7 +343,7 @@
                     </li>
                     <li class="entry">
                         <div>
-                            <h3>Robust Inference for the Regression Coefficients in Dynamic Panel Data Models</h3>
+                            <h3><a href="https://ssrn.com/abstract=7835438" target="_blank" rel="noopener">Robust Inference for the Regression Coefficients in Dynamic Panel Data Models</a></h3>
                             <p class="authors">with Donald W. K. Andrews and <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a></p>
                             <p><a class="eprint" href="https://ssrn.com/abstract=7835438" target="_blank" rel="noopener">SSRN 7835438</a></p>
                         </div>
@@ -359,7 +351,7 @@
                     </li>
                     <li class="entry">
                         <div>
-                            <h3>Social Interactions Models with Latent Structures</h3>
+                            <h3><a href="https://arxiv.org/pdf/2602.06435" target="_blank" rel="noopener">Social Interactions Models with Latent Structures</a></h3>
                             <p class="authors">with <a href="https://sites.google.com/view/zjlin" target="_blank" rel="noopener">Zhongjian Lin</a> and <a href="https://zhentaoshi.github.io/" target="_blank" rel="noopener">Zhentao Shi</a></p>
                             <p><span class="status">Revise and resubmit at <em>Journal of Econometrics</em></span> <a class="eprint" href="https://arxiv.org/pdf/2602.06435" target="_blank" rel="noopener">arXiv:2602.06435</a></p>
                         </div>
@@ -367,7 +359,7 @@
                     </li>
                     <li class="entry">
                         <div>
-                            <h3>A Relaxation Approach to Synthetic Control</h3>
+                            <h3><a href="https://arxiv.org/abs/2508.01793" target="_blank" rel="noopener">A Relaxation Approach to Synthetic Control</a></h3>
                             <p class="authors">with <a href="https://cwleo.github.io/" target="_blank" rel="noopener">Chengwang Liao</a> and <a href="https://zhentaoshi.github.io/" target="_blank" rel="noopener">Zhentao Shi</a></p>
                             <p><span class="status">Revise and resubmit at <em>Econometric Theory</em></span> <a class="eprint" href="https://arxiv.org/abs/2508.01793" target="_blank" rel="noopener">arXiv:2508.01793</a></p>
                         </div>
@@ -375,7 +367,7 @@
                     </li>
                     <li class="entry">
                         <div>
-                            <h3>Bagging the Network</h3>
+                            <h3><a href="https://arxiv.org/abs/2410.23852" target="_blank" rel="noopener">Bagging the Network</a></h3>
                             <p class="authors">with <a href="https://mingliecon.github.io/" target="_blank" rel="noopener">Ming Li</a> and <a href="https://zhentaoshi.github.io/" target="_blank" rel="noopener">Zhentao Shi</a></p>
                             <p><span class="status">Submitted</span> <a class="eprint" href="https://arxiv.org/abs/2410.23852" target="_blank" rel="noopener">arXiv:2410.23852</a></p>
                         </div>
@@ -394,34 +386,6 @@
                     <li class="entry">
                         <p>CUHK brownbag (Hong Kong), SETA (Macao), ICES (Harbin), ESWC (Seoul)</p>
                         <p class="when">2025</p>
-                    </li>
-                </ul>
-            </section>
-
-            <section class="row" aria-labelledby="education">
-                <h2 id="education">Education</h2>
-                <ul class="entries compact">
-                    <li class="entry">
-                        <div>
-                            <h3>Ph.D. Candidate</h3>
-                            <p>The Chinese University of Hong Kong, Hong Kong, China</p>
-                            <p class="note">Advisor: Zhentao Shi</p>
-                        </div>
-                        <p class="when">2023&ndash;present</p>
-                    </li>
-                    <li class="entry">
-                        <div>
-                            <h3>Master, Coursework, Statistics and Finance</h3>
-                            <p>University of Science and Technology of China, Hefei, China</p>
-                        </div>
-                        <p class="when">2021&ndash;2023</p>
-                    </li>
-                    <li class="entry">
-                        <div>
-                            <h3>Bachelor, Statistics and Finance</h3>
-                            <p>University of Science and Technology of China, Hefei, China</p>
-                        </div>
-                        <p class="when">2017&ndash;2021</p>
                     </li>
                 </ul>
             </section>
